@@ -17,4 +17,3 @@ Python, PyTorch, TensorFlow, FastAPI, Qdrant, OpenCV, Docker, Git
 
 ## Contact
 [![Email](https://img.shields.io/badge/Email-Contact_Me-informational)](mailto:mohammadmolavi97@gmail.com)
-Phone Number: +989186334922
