@@ -3,8 +3,7 @@
 Junior AI/ML Engineer focused on:
 - Computer Vision
 - Generative AI and RAG
-- Medical AI
-- Multimodal Learning
+  
 
 ## Featured Projects
 - [RAG Pipeline with Qdrant and FastAPI](https://github.com/mohammadmolavi/RAG_PIPELINE)
